@@ -1,0 +1,7 @@
+
+say "NEXUS SCIENTIFIC ENGINE"
+say "Testing symbolic differentiation..."
+
+let result = calculus_derivative("x^2 + 3x + 2", "x")
+
+say result
