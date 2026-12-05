@@ -1,0 +1,20 @@
+
+say "================================"
+say "       NEXUS AUDIO ENGINE"
+say "================================"
+
+say "Playing sine wave..."
+graph sin(x)
+play_graph sin(x) tempo 120
+
+say "Playing cosine wave..."
+graph cos(x)
+play_graph cos(x) tempo 150
+
+say "Playing quadratic function..."
+graph x^2
+play_graph x^2 tempo 100
+
+say "================================"
+say "       AUDIO TEST COMPLETE"
+say "================================"

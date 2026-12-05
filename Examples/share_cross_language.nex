@@ -1,0 +1,13 @@
+
+let number = 30
+share number
+
+say "Testing shared variables..."
+
+language r {
+    print(number + 12)
+}
+
+language julia {
+    println(number * 5)
+}

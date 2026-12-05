@@ -1,0 +1,10 @@
+
+say "=============================="
+say "      NEXUS PYTHON 3D"
+say "=============================="
+
+language python {
+    launch_3d_graph(
+        z=3 * sin(x**2) * sin(y * 36)
+    )
+}

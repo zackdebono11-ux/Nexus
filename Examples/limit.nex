@@ -1,0 +1,6 @@
+
+say "NEXUS LIMIT TEST"
+
+let result = calculus_limit("(x^2 - 1)/(x - 1)", "x", 1)
+
+say result

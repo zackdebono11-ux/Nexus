@@ -1,0 +1,8 @@
+
+say "================================"
+say "       NEXUS GRAPH ENGINE"
+say "================================"
+
+graph sin(x)
+graph cos(x)
+graph x^2

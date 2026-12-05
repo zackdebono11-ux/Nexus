@@ -1,0 +1,6 @@
+
+let numbers = "10,20,30,40,50"
+
+share numbers
+
+say numbers

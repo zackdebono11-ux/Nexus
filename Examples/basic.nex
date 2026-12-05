@@ -1,0 +1,14 @@
+say "================================"
+say "      NEXUS BASIC ENGINE"
+say "================================"
+
+language basic {
+    PRINT "Hello from NEXUS!"
+
+    DIM number AS INTEGER
+
+    number = 42
+
+    PRINT "The answer is:"
+    PRINT number
+}

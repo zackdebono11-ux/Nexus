@@ -1,0 +1,17 @@
+# Rust build output
+engine3d/target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Secrets
+credentials.json
+token.json
+.env
