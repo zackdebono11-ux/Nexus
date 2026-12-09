@@ -9,3 +9,6 @@ Auto installs dependencies
 
 **Notice**
 This language is still in the works, so this is an early release
+
+**Next release features expected:**
+Algebraic equation solving
