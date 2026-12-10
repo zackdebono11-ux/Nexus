@@ -11,4 +11,4 @@ Auto installs dependencies
 This language is still in the works, so this is an early release. Bevy will be required. I am going to fix so that Bevy will be auto installed soon.
 
 **Next release features expected:**
-Algebraic equation solving
+Algebraic equation solving and exe file
